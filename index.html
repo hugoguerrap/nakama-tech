@@ -201,6 +201,22 @@ footer{border-top:1px solid var(--line);padding:56px 0 44px;margin-top:30px}
   *{animation:none!important;transition:none!important}
   .rev,.hero [data-s],.loop .step,.headline-mark path{opacity:1!important;transform:none!important;filter:none!important;stroke-dashoffset:0!important}
 }
+
+/* servicios */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.svc-card{background:var(--paper-2);border:1px solid var(--line);border-radius:20px;padding:34px 30px;transition:transform .3s var(--ease),box-shadow .3s,border-color .3s}
+.svc-card:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(31,27,20,.1);border-color:var(--ochre)}
+.svc-card .ico{width:46px;height:46px;border-radius:12px;background:var(--ochre-soft);display:flex;align-items:center;justify-content:center;margin-bottom:22px;color:var(--burgundy)}
+.svc-card .ico svg{width:24px;height:24px}
+.svc-card h3{font-size:24px;margin-bottom:12px}
+.svc-card p{color:var(--ink-soft);font-size:15.5px;line-height:1.55}
+.svc-card .for{margin-top:16px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:1px;color:var(--ink-faint)}
+@media(max-width:860px){.svc{grid-template-columns:1fr}}
+/* contacto */
+.contact-sec{text-align:center}
+.contact-sec h2{font-size:clamp(40px,7vw,76px)}
+.contact-sec p{color:var(--ink-soft);font-size:19px;margin:22px auto 36px;max-width:46ch}
+.contact-cta{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
 </style>
 </head>
 <body>
@@ -218,9 +234,10 @@ footer{border-top:1px solid var(--line);padding:56px 0 44px;margin-top:30px}
     <div class="navlinks">
       <a href="#pienso">cómo trabajo</a>
       <a href="#obra">la obra</a>
+      <a href="#servicios">servicios</a>
       <a href="#escritos">escritos</a>
-      <a href="#ahora">ahora</a>
-      <a class="btn btn-primary" href="#academia">la academia</a>
+      <a href="#academia">academia</a>
+      <a class="btn btn-primary" href="#contacto">conversemos</a>
     </div>
     <button class="menu-toggle" aria-label="menú">
       <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -239,7 +256,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 44px;margin-top:30px}
       <p class="lead" data-s="3"><b>soy hugo, ingeniero de software.</b> construyo agentes de ia que hacen el trabajo de verdad —corriendo en producción, no en una demo bonita. si una cosa no funciona fuera de la pantalla, no me interesa.</p>
       <div class="hero-cta" data-s="3">
         <a class="btn btn-primary" href="#obra">mira lo que construyo</a>
-        <a class="btn btn-ghost" href="#escritos">lee lo que pienso</a>
+        <a class="btn btn-ghost" href="#servicios">trabajemos juntos</a>
         <span class="cav hero-note">sin humo. con filo.</span>
       </div>
     </div>
@@ -283,6 +300,37 @@ footer{border-top:1px solid var(--line);padding:56px 0 44px;margin-top:30px}
           <h3>crypto desk</h3>
           <p>una mesa de 7 agentes que analiza y opera en paper. perdió plata y me enseñó más que cualquier tutorial. lo cuento tal cual pasó, sin maquillar.</p>
           <div class="proof">// multi-agente · honesto sobre el resultado</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section id="servicios">
+    <div class="wrap">
+      <div class="sec-head rev">
+        <span class="eb lbl">servicios</span>
+        <h2>lo que construyo para ti.</h2>
+        <p>ahora trabajo por mi cuenta. si tienes un proceso que te duele, lo automatizo —o te enseño a hacerlo. dos formas: que lo construya yo, o que aprendas a construirlo.</p>
+      </div>
+      <div class="svc">
+        <div class="svc-card rev">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M9 7H6a3 3 0 0 0 0 6h3"/><path d="M15 17h3a3 3 0 0 0 0-6h-3"/><path d="M8 12h8"/></svg></div>
+          <h3>implementación</h3>
+          <p>te construyo agentes y automatizaciones a medida, corriendo en producción —no en una demo. quedan funcionando y son tuyos.</p>
+          <div class="for">// para pymes y equipos</div>
+        </div>
+        <div class="svc-card rev">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></div>
+          <h3>capacitación</h3>
+          <p>te enseño a ti o a tu equipo a construir y operar ia sobre tus casos reales. al terminar saben hacerlo, no solo pedir prompts.</p>
+          <div class="for">// 1:1 o equipos</div>
+        </div>
+        <div class="svc-card rev">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 11l18-8-8 18-2-7-8-3z"/></svg></div>
+          <h3>workshops &amp; charlas</h3>
+          <p>sesiones para equipos y empresas que quieren entrarle a la ia en serio —aplicada a su trabajo, sin humo.</p>
+          <div class="for">// empresas y eventos</div>
         </div>
       </div>
     </div>
@@ -347,6 +395,19 @@ footer{border-top:1px solid var(--line);padding:56px 0 44px;margin-top:30px}
     </div>
   </section>
 
+  <!-- CONTACTO -->
+  <section id="contacto" class="contact-sec">
+    <div class="wrap rev">
+      <span class="eb lbl">trabajemos juntos</span>
+      <h2>¿lo construimos <em>juntos</em>?</h2>
+      <p>cuéntame qué proceso te duele. te digo derecho si la ia lo resuelve —y cómo. sin humo, sin compromiso.</p>
+      <div class="contact-cta">
+        <a class="btn btn-primary" href="https://wa.me/56964267220" target="_blank" rel="noopener">conversemos por whatsapp</a>
+        <a class="btn btn-ghost" href="https://instagram.com/hugodguerra" target="_blank" rel="noopener">escríbeme por instagram</a>
+      </div>
+    </div>
+  </section>
+
 </main>
 
 <footer>
@@ -356,6 +417,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 44px;margin-top:30px}
       <div class="foot-links">
         <a href="https://instagram.com/hugodguerra" target="_blank" rel="noopener">instagram ↗</a>
         <a href="https://github.com/hugoguerrap" target="_blank" rel="noopener">github ↗</a>
+        <a href="#servicios">servicios</a>
         <a href="#academia">academia</a>
         <a href="#escritos">escritos</a>
       </div>
