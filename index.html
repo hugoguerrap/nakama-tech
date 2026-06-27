@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hugo Guerra — ia que hace, no que habla</title>
-<meta name="description" content="Soy Hugo. Construyo agentes de IA que trabajan en problemas reales y escribo sobre cómo lo hago. Aprendiendo en voz alta. Nakama Tech · Chile.">
-<meta property="og:title" content="Hugo Guerra — ia que hace, no que habla">
-<meta property="og:description" content="Construyo agentes de IA que producen, no demos. Proyectos reales, escritos y comunidad. Chile.">
+<title>Nakama Tech — agentes de IA para tu empresa</title>
+<meta name="description" content="Nakama Tech: ponemos agentes de IA a trabajar en tu negocio. Implementación, capacitación y comunidad. Para PyMEs y equipos en Chile.">
+<meta property="og:title" content="Nakama Tech — agentes de IA para tu empresa">
+<meta property="og:description" content="Ponemos agentes de IA a trabajar en tu negocio. Implementación, capacitación y comunidad. Chile.">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -72,7 +72,7 @@ header.shrunk nav{height:62px}
 .headline-mark path{stroke:var(--ochre);stroke-width:9;fill:none;stroke-linecap:round;
   stroke-dasharray:340;stroke-dashoffset:340;transition:stroke-dashoffset 1s var(--ease) .9s}
 body.loaded .headline-mark path{stroke-dashoffset:0}
-.hero .lead{font-size:clamp(18px,2.2vw,23px);color:var(--ink-soft);max-width:42ch;margin:34px 0 0;line-height:1.5}
+.hero .lead{font-size:clamp(18px,2.2vw,23px);color:var(--ink-soft);max-width:44ch;margin:34px 0 0;line-height:1.5}
 .hero .lead b{color:var(--ink);font-weight:700}
 .hero-cta{display:flex;gap:16px;flex-wrap:wrap;margin-top:42px;align-items:center}
 .hero-note{font-size:30px;margin-left:6px}
@@ -94,8 +94,10 @@ section{padding:92px 0}
 .sec-head h2{font-size:clamp(34px,5vw,58px)}
 .sec-head p{color:var(--ink-soft);font-size:18px;margin-top:18px;max-width:48ch}
 .lbl{display:block;margin-bottom:18px}
+.bigp{font-size:clamp(18px,2.2vw,23px);color:var(--ink-soft);line-height:1.55;max-width:62ch}
+.bigp b{color:var(--ink);font-weight:700}
 
-/* manifiesto (cómo pienso) — anchor */
+/* manifiesto / proceso */
 .manifesto{background:var(--ink);color:var(--paper);border-radius:28px;
   padding:clamp(40px,6vw,76px);position:relative;overflow:hidden;
   background-image:repeating-linear-gradient(var(--ink) 0 46px,rgba(255,255,255,.035) 46px 48px)}
@@ -114,47 +116,7 @@ section{padding:92px 0}
 .manifesto.in .loop .step:nth-child(4){transition-delay:.7s}
 .loop .step b{color:var(--ochre)}
 
-/* stats */
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;
-  border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:38px 0;margin:0 0 28px}
-.stat .num{font-size:clamp(40px,6vw,64px);font-weight:800;letter-spacing:-.03em;color:var(--burgundy);line-height:1}
-.stat .lab{font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:1px;text-transform:uppercase;color:var(--ink-faint);margin-top:10px}
-
-/* proyectos / la obra */
-.proj{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-.p-card{border:1px solid var(--line);border-radius:18px;padding:30px 28px;background:var(--paper);
-  position:relative;overflow:hidden;transition:border-color .3s,transform .3s var(--ease),box-shadow .3s}
-.p-card::before{content:"";position:absolute;left:0;top:0;width:3px;height:100%;background:var(--burgundy);transform:scaleY(0);transform-origin:top;transition:transform .4s var(--ease)}
-.p-card:hover{border-color:var(--burgundy);transform:translateY(-4px);box-shadow:0 18px 38px rgba(31,27,20,.08)}
-.p-card:hover::before{transform:scaleY(1)}
-.p-card .tag{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--ink-faint)}
-.p-card h3{font-size:26px;margin:14px 0 10px}
-.p-card p{color:var(--ink-soft);font-size:15.5px;line-height:1.55}
-.proof{margin-top:18px;font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--burgundy)}
-
-/* escritos */
-.writing{border-top:1px solid var(--line)}
-.w-row{display:flex;align-items:baseline;gap:24px;padding:26px 6px;border-bottom:1px solid var(--line);
-  transition:padding-left .3s var(--ease),background .3s;position:relative}
-.w-row:hover{padding-left:18px;background:linear-gradient(90deg,rgba(201,169,92,.1),transparent)}
-.w-row .wt{font-size:clamp(20px,2.6vw,28px);font-weight:700;letter-spacing:-.01em;flex:1;text-transform:lowercase}
-.w-row .wm{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--ink-faint);white-space:nowrap;letter-spacing:1px}
-.w-soon{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1px;
-  color:var(--burgundy);border:1px solid rgba(156,42,26,.3);border-radius:30px;padding:3px 10px;margin-left:14px}
-
-/* ahora */
-.now{background:var(--paper-2);border:1px solid var(--line);border-radius:24px;padding:clamp(34px,5vw,52px)}
-.now .nh{display:flex;align-items:center;gap:12px;margin-bottom:24px}
-.dot{width:10px;height:10px;border-radius:50%;background:#2e8b57;position:relative}
-.dot::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid #2e8b57;opacity:.5;animation:pulse 2s ease-out infinite}
-@keyframes pulse{0%{transform:scale(.7);opacity:.6}100%{transform:scale(1.5);opacity:0}}
-.now .nh span{font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--ink-soft)}
-.now ul{list-style:none;display:grid;gap:16px}
-.now li{display:flex;gap:14px;font-size:18px;color:var(--ink-soft);line-height:1.5}
-.now li b{color:var(--ink);font-weight:700}
-.now li::before{content:"→";color:var(--ochre);font-weight:800}
-
-/* academia (llamado suave) */
+/* academia / comunidad */
 .academia{background:var(--burgundy);color:var(--paper);border-radius:28px;padding:clamp(44px,6vw,76px);text-align:center;position:relative;overflow:hidden}
 .academia::after{content:"";position:absolute;width:420px;height:420px;border-radius:50%;
   background:radial-gradient(circle,rgba(201,169,92,.25),transparent 70%);top:-160px;right:-120px;pointer-events:none}
@@ -168,7 +130,7 @@ section{padding:92px 0}
 .wait .btn:hover{background:#000;transform:translateY(-2px)}
 .wait-note{margin-top:18px;font-size:14px;color:rgba(252,248,238,.6);position:relative}
 
-/* footer / presencia */
+/* footer */
 footer{border-top:1px solid var(--line);padding:56px 0 44px;margin-top:30px}
 .foot-top{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:28px;margin-bottom:40px}
 .foot-top h3{font-size:clamp(28px,4vw,44px);max-width:14ch}
@@ -183,24 +145,6 @@ footer{border-top:1px solid var(--line);padding:56px 0 44px;margin-top:30px}
 /* reveal */
 .rev{opacity:0;transform:translateY(30px);filter:blur(4px);transition:opacity .8s var(--ease),transform .8s var(--ease),filter .8s var(--ease)}
 .rev.in{opacity:1;transform:none;filter:none}
-.proj .rev:nth-child(2){transition-delay:.08s}
-.proj .rev:nth-child(3){transition-delay:.16s}
-.proj .rev:nth-child(4){transition-delay:.24s}
-.writing .rev:nth-child(2){transition-delay:.06s}
-.writing .rev:nth-child(3){transition-delay:.12s}
-.writing .rev:nth-child(4){transition-delay:.18s}
-
-@media(max-width:860px){
-  .navlinks{display:none}.menu-toggle{display:block}
-  .proj,.stats{grid-template-columns:1fr}
-  .stats{gap:30px;text-align:center}
-  section{padding:62px 0}.hero{padding:64px 0 56px}
-  .w-row{flex-direction:column;gap:8px}
-}
-@media(prefers-reduced-motion:reduce){
-  *{animation:none!important;transition:none!important}
-  .rev,.hero [data-s],.loop .step,.headline-mark path{opacity:1!important;transform:none!important;filter:none!important;stroke-dashoffset:0!important}
-}
 
 /* servicios */
 .svc{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
@@ -211,12 +155,22 @@ footer{border-top:1px solid var(--line);padding:56px 0 44px;margin-top:30px}
 .svc-card h3{font-size:24px;margin-bottom:12px}
 .svc-card p{color:var(--ink-soft);font-size:15.5px;line-height:1.55}
 .svc-card .for{margin-top:16px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:1px;color:var(--ink-faint)}
+.svc .rev:nth-child(2){transition-delay:.08s}.svc .rev:nth-child(3){transition-delay:.16s}
 @media(max-width:860px){.svc{grid-template-columns:1fr}}
 /* contacto */
 .contact-sec{text-align:center}
 .contact-sec h2{font-size:clamp(40px,7vw,76px)}
 .contact-sec p{color:var(--ink-soft);font-size:19px;margin:22px auto 36px;max-width:46ch}
 .contact-cta{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+
+@media(max-width:860px){
+  .navlinks{display:none}.menu-toggle{display:block}
+  section{padding:62px 0}.hero{padding:64px 0 56px}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .rev,.hero [data-s],.loop .step,.headline-mark path{opacity:1!important;transform:none!important;filter:none!important;stroke-dashoffset:0!important}
+}
 </style>
 </head>
 <body>
@@ -230,13 +184,12 @@ footer{border-top:1px solid var(--line);padding:56px 0 44px;margin-top:30px}
 
 <header id="hdr">
   <div class="wrap"><nav>
-    <a class="brand" href="#top"><svg><use href="#hat"/></svg><span>hugo<b>.</b>guerra</span></a>
+    <a class="brand" href="#top"><svg><use href="#hat"/></svg><span>nakama<b>.</b>tech</span></a>
     <div class="navlinks">
-      <a href="#pienso">cómo trabajo</a>
-      <a href="#obra">la obra</a>
       <a href="#servicios">servicios</a>
-      <a href="#escritos">escritos</a>
-      <a href="#academia">academia</a>
+      <a href="#proceso">cómo trabajamos</a>
+      <a href="#comunidad">comunidad</a>
+      <a href="#nosotros">nosotros</a>
       <a class="btn btn-primary" href="#contacto">conversemos</a>
     </div>
     <button class="menu-toggle" aria-label="menú">
@@ -251,56 +204,13 @@ footer{border-top:1px solid var(--line);padding:56px 0 44px;margin-top:30px}
   <section class="hero">
     <svg class="stamp" data-s="4"><use href="#hat"/></svg>
     <div class="wrap">
-      <span class="eb" data-s="1">hugo guerra · ingeniero · chile</span>
+      <span class="eb" data-s="1">nakama tech · agentes de ia para tu empresa · chile</span>
       <h1 data-s="2">ia que <span class="headline-mark"><em>hace</em><svg viewBox="0 0 300 20" preserveAspectRatio="none"><path d="M4 13 C70 4, 150 4, 296 11"/></svg></span>,<br>no que habla.</h1>
-      <p class="lead" data-s="3"><b>soy hugo, ingeniero de software.</b> construyo agentes de ia que hacen el trabajo de verdad —corriendo en producción, no en una demo bonita. si una cosa no funciona fuera de la pantalla, no me interesa.</p>
+      <p class="lead" data-s="3"><b>en nakama tech ponemos agentes de ia a trabajar en tu negocio</b> —corriendo en producción, no en demos. te lo construimos, o capacitamos a tu equipo para que lo opere.</p>
       <div class="hero-cta" data-s="3">
-        <a class="btn btn-primary" href="#obra">mira lo que construyo</a>
-        <a class="btn btn-ghost" href="#servicios">trabajemos juntos</a>
+        <a class="btn btn-primary" href="#contacto">cotiza tu proyecto</a>
+        <a class="btn btn-ghost" href="#servicios">ver servicios</a>
         <span class="cav hero-note">sin humo. con filo.</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- CÓMO PIENSO (anchor) -->
-  <section id="pienso">
-    <div class="wrap">
-      <div class="manifesto rev">
-        <span class="eb">cómo trabajo</span>
-        <h2>si no funciona <em>fuera del demo</em>, no me sirve.</h2>
-        <p>soy ingeniero, no vendedor de ia. me importa que la cosa corra en producción, que sea simple de mantener, y que alguien que sabe del tema la pueda revisar sin que se le caiga. cuando algo falla —y falla— lo cuento tal cual. prefiero eso a un demo perfecto que no aguanta el mundo real.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- LA OBRA -->
-  <section id="obra">
-    <div class="wrap">
-      <div class="sec-head rev">
-        <span class="eb lbl">la obra</span>
-        <h2>cosas que construí. acá las cuento yo.</h2>
-        <p>no son case studies de agencia. es lo que armé, por qué, y qué aprendí —incluido lo que salió mal.</p>
-      </div>
-
-      <div class="proj">
-        <div class="p-card rev">
-          <span class="tag">bio · descubrimiento</span>
-          <h3>autolab</h3>
-          <p>armé agentes que proponen y filtran candidatos de moléculas, y los validé yo contra pubchem. quería ver si la ia servía para ciencia de verdad, no para conversar.</p>
-          <div class="proof">// validado en pubchem · con control positivo</div>
-        </div>
-        <div class="p-card rev">
-          <span class="tag">cultura · datos</span>
-          <h3>freestyle engine</h3>
-          <p>convertí 1.949 batallas y 538 mcs en embeddings para buscar y comparar el rap chileno por significado, no por palabras. el dominio más raro y el que más me enseñó.</p>
-          <div class="proof">// embeddings · búsqueda por significado</div>
-        </div>
-        <div class="p-card rev">
-          <span class="tag">mercados · agentes</span>
-          <h3>crypto desk</h3>
-          <p>una mesa de 7 agentes que analiza y opera en paper. perdió plata y me enseñó más que cualquier tutorial. lo cuento tal cual pasó, sin maquillar.</p>
-          <div class="proof">// multi-agente · honesto sobre el resultado</div>
-        </div>
       </div>
     </div>
   </section>
@@ -310,20 +220,20 @@ footer{border-top:1px solid var(--line);padding:56px 0 44px;margin-top:30px}
     <div class="wrap">
       <div class="sec-head rev">
         <span class="eb lbl">servicios</span>
-        <h2>lo que construyo para ti.</h2>
-        <p>ahora trabajo por mi cuenta. si tienes un proceso que te duele, lo automatizo —o te enseño a hacerlo. dos formas: que lo construya yo, o que aprendas a construirlo.</p>
+        <h2>lo que hacemos por tu negocio.</h2>
+        <p>dos formas de poner la ia a trabajar sobre tus procesos reales: la construimos nosotros, o formamos a tu equipo para que la opere.</p>
       </div>
       <div class="svc">
         <div class="svc-card rev">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M9 7H6a3 3 0 0 0 0 6h3"/><path d="M15 17h3a3 3 0 0 0 0-6h-3"/><path d="M8 12h8"/></svg></div>
           <h3>implementación</h3>
-          <p>te construyo agentes y automatizaciones a medida, corriendo en producción —no en una demo. quedan funcionando y son tuyos.</p>
+          <p>construimos agentes y automatizaciones a medida que corren en producción —no en una demo. quedan funcionando y son tuyos.</p>
           <div class="for">// para pymes y equipos</div>
         </div>
         <div class="svc-card rev">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></div>
           <h3>capacitación</h3>
-          <p>te enseño a ti o a tu equipo a construir y operar ia sobre tus casos reales. al terminar saben hacerlo, no solo pedir prompts.</p>
+          <p>formamos a ti y a tu equipo para construir y operar ia sobre sus casos reales. al terminar saben hacerlo, no solo pedir prompts.</p>
           <div class="for">// 1:1 o equipos</div>
         </div>
         <div class="svc-card rev">
@@ -336,56 +246,41 @@ footer{border-top:1px solid var(--line);padding:56px 0 44px;margin-top:30px}
     </div>
   </section>
 
-  <!-- ESCRITOS -->
-  <section id="escritos">
+  <!-- CÓMO TRABAJAMOS -->
+  <section id="proceso">
+    <div class="wrap">
+      <div class="manifesto rev">
+        <span class="eb">cómo trabajamos</span>
+        <h2>del problema a algo que <em>funciona</em>.</h2>
+        <p>no partimos por la tecnología, partimos por tu proceso. lo entendemos, construimos la solución más simple que sirva, y la dejamos corriendo —con tu equipo capaz de operarla. sin humo, sin amarrarte.</p>
+        <div class="loop">
+          <span class="step"><b>01</b> entendemos tu proceso</span>
+          <span class="step"><b>02</b> construimos lo más simple que funcione</span>
+          <span class="step"><b>03</b> lo dejamos en producción</span>
+          <span class="step"><b>04</b> capacitamos a tu equipo</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- POR QUÉ NOSOTROS -->
+  <section id="nosotros">
     <div class="wrap">
       <div class="sec-head rev">
-        <span class="eb lbl">escritos</span>
-        <h2>escribo lo que voy entendiendo.</h2>
-        <p>no son tutoriales. es cómo razono un problema de ia antes de tocarlo, y qué descubro cuando me equivoco.</p>
+        <span class="eb lbl">por qué nosotros</span>
+        <h2>no somos una consultora de powerpoints.</h2>
       </div>
-      <div class="writing">
-        <a class="w-row rev" href="#">
-          <span class="wt">por qué la ia que más vende es la que menos hace <span class="w-soon">pronto</span></span>
-          <span class="wm">opinión</span>
-        </a>
-        <a class="w-row rev" href="#">
-          <span class="wt">construí un agente para validar antibióticos: lo bueno y lo que salió mal <span class="w-soon">pronto</span></span>
-          <span class="wm">caso</span>
-        </a>
-        <a class="w-row rev" href="#">
-          <span class="wt">embeddings para entender el rap chileno <span class="w-soon">pronto</span></span>
-          <span class="wm">caso</span>
-        </a>
-        <a class="w-row rev" href="#">
-          <span class="wt">7 agentes, una mesa de trading, y la plata que perdí <span class="w-soon">pronto</span></span>
-          <span class="wm">caso</span>
-        </a>
-      </div>
+      <p class="bigp rev">soy <b>hugo</b>, fundador de nakama tech. soy ingeniero, no vendedor de ia: antes de venderte algo, lo construyo. llevo años metiendo agentes en dominios reales —ciencia, mercados, datos— y eso es justo lo que aplico en tu empresa. <b>si algo no funciona fuera del demo, no te lo ofrecemos.</b></p>
     </div>
   </section>
 
-  <!-- AHORA -->
-  <section id="ahora">
-    <div class="wrap">
-      <div class="now rev">
-        <div class="nh"><span class="dot"></span><span>ahora · junio 2026</span></div>
-        <ul>
-          <li><span><b>armando la academia nakama</b> — definiendo el primer grupo y con qué proyectos arrancamos.</span></li>
-          <li><span><b>metiendo agentes en producción</b> — menos demo, más cosas que corren solas y aguantan.</span></li>
-          <li><span><b>escribiendo lo que aprendí en crypto</b> — qué falló en la mesa de 7 agentes y qué me llevo.</span></li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- ACADEMIA (llamado suave) -->
-  <section id="academia">
+  <!-- COMUNIDAD -->
+  <section id="comunidad">
     <div class="wrap">
       <div class="academia rev">
-        <span class="eb">próximamente</span>
-        <h2>la academia nakama.</h2>
-        <p>una comunidad para construir agentes de verdad: agarramos un problema real y no paramos hasta que funciona. cuando abra, te aviso.</p>
+        <span class="eb">comunidad · próximamente</span>
+        <h2>la comunidad nakama.</h2>
+        <p>un espacio para aprender a construir agentes de ia de verdad —con casos reales, no teoría. para los que quieren dejar de mirar y empezar a hacer. déjanos tu correo y te avisamos cuando abra.</p>
         <form class="wait" onsubmit="return waitlist(event)">
           <input type="email" placeholder="tu correo" required>
           <button class="btn" type="submit">avísame</button>
@@ -399,11 +294,11 @@ footer{border-top:1px solid var(--line);padding:56px 0 44px;margin-top:30px}
   <section id="contacto" class="contact-sec">
     <div class="wrap rev">
       <span class="eb lbl">trabajemos juntos</span>
-      <h2>¿lo construimos <em>juntos</em>?</h2>
-      <p>cuéntame qué proceso te duele. te digo derecho si la ia lo resuelve —y cómo. sin humo, sin compromiso.</p>
+      <h2>¿automatizamos tu <em>proceso</em>?</h2>
+      <p>cuéntanos qué te duele. te decimos derecho si la ia lo resuelve —y cómo. sin humo, sin compromiso.</p>
       <div class="contact-cta">
         <a class="btn btn-primary" href="https://wa.me/56964267220" target="_blank" rel="noopener">conversemos por whatsapp</a>
-        <a class="btn btn-ghost" href="https://instagram.com/hugodguerra" target="_blank" rel="noopener">escríbeme por instagram</a>
+        <a class="btn btn-ghost" href="https://instagram.com/hugodguerra" target="_blank" rel="noopener">escríbenos por instagram</a>
       </div>
     </div>
   </section>
@@ -413,13 +308,13 @@ footer{border-top:1px solid var(--line);padding:56px 0 44px;margin-top:30px}
 <footer>
   <div class="wrap">
     <div class="foot-top">
-      <h3>construyo, mido y cuento lo que pasó.</h3>
+      <h3>ponemos la ia a trabajar.</h3>
       <div class="foot-links">
+        <a href="#servicios">servicios</a>
+        <a href="#comunidad">comunidad</a>
+        <a href="#contacto">contacto</a>
         <a href="https://instagram.com/hugodguerra" target="_blank" rel="noopener">instagram ↗</a>
         <a href="https://github.com/hugoguerrap" target="_blank" rel="noopener">github ↗</a>
-        <a href="#servicios">servicios</a>
-        <a href="#academia">academia</a>
-        <a href="#escritos">escritos</a>
       </div>
     </div>
     <div class="foot-bot">
@@ -434,22 +329,9 @@ const reduce = matchMedia('(prefers-reduced-motion:reduce)').matches;
 requestAnimationFrame(()=>document.body.classList.add('loaded'));
 
 const io=new IntersectionObserver((es)=>{es.forEach(e=>{
-  if(e.isIntersecting){
-    e.target.classList.add('in');
-    e.target.querySelectorAll?.('[data-count]').forEach(countUp);
-    io.unobserve(e.target);
-  }
+  if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}
 })},{threshold:.16});
 document.querySelectorAll('.rev').forEach(el=>io.observe(el));
-
-function countUp(el){
-  const end=+el.dataset.count, suf=el.dataset.suffix||'', sep=el.dataset.sep;
-  if(reduce){el.textContent=fmt(end,sep)+suf;return}
-  const dur=1300, t0=performance.now();
-  (function tick(t){const p=Math.min((t-t0)/dur,1), e=1-Math.pow(1-p,3);
-    el.textContent=fmt(Math.round(end*e),sep)+suf; if(p<1)requestAnimationFrame(tick);})(t0);
-}
-function fmt(n,sep){return sep?n.toLocaleString('es-CL'):n}
 
 const hdr=document.getElementById('hdr');
 const links=[...document.querySelectorAll('.navlinks a[href^="#"]:not(.btn)')];
@@ -461,7 +343,7 @@ addEventListener('scroll',()=>{
   links.forEach((a,i)=>a.classList.toggle('active',i===cur));
 },{passive:true});
 
-function waitlist(e){e.preventDefault();document.getElementById('wn').textContent='listo, te aviso apenas abra. gracias.';e.target.reset();return false}
+function waitlist(e){e.preventDefault();document.getElementById('wn').textContent='listo, te avisamos apenas abra. gracias.';e.target.reset();return false}
 </script>
 </body>
 </html>
